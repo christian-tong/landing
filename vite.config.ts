@@ -5,6 +5,16 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: {
+    headers: {
+      'X-Content-Type-Options': 'nosniff',
+    },
+  },
+  preview: {
+    headers: {
+      'X-Content-Type-Options': 'nosniff',
+    },
+  },
   plugins: [
     tailwindcss(),
     react(),
